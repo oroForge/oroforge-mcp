@@ -1,5 +1,7 @@
 # oroForge MCP server
 
+[![mcptry](https://mcptry.com/badge/com.oroforge/oroforge)](https://mcptry.com/servers/com.oroforge/oroforge)
+
 Connect the AI agent you already use to [oroForge](https://www.oroforge.com/features/mcp-server), PLM for hardware teams. Agents can read and edit your BOMs, parts and projects, check part stock and pricing, and open engineering change orders. Every change is in the audit log, and only a person can approve a change order.
 
 This is a hosted, remote MCP server. There is nothing to install or run. Claude connects in a couple of clicks, and any agent that supports remote MCP servers can connect the same way.
