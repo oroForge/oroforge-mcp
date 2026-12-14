@@ -3,8 +3,17 @@
   "name": "com.oroforge/oroforge",
   "title": "oroForge",
   "description": "PLM for hardware teams: BOMs, parts, sourcing and change orders. Agents never approve changes.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://www.oroforge.com/features/mcp-server",
+  "icons": [
+    {
+      "src": "https://www.oroforge.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/oroForge/oroforge-mcp",
     "source": "github"
