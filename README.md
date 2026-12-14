@@ -1,6 +1,6 @@
 # oroForge MCP server
 
-Connect Claude and other AI agents to [oroForge](https://www.oroforge.com), PLM for hardware teams. Agents can read and edit your BOMs, parts and projects, check DigiKey and Mouser stock, and open engineering change orders. Every change is in the audit log, and only a person can approve a change order.
+Connect Claude and other AI agents to [oroForge](https://www.oroforge.com), PLM for hardware teams. Agents can read and edit your BOMs, parts and projects, check part stock and pricing, and open engineering change orders. Every change is in the audit log, and only a person can approve a change order.
 
 This is a hosted, remote MCP server. There is nothing to install or run.
 
@@ -50,7 +50,7 @@ When you sign in you choose what the agent may do:
 - An agent never approves a change order or requests changes on one. Only a person can.
 
 **Sourcing**
-- DigiKey and Mouser stock and pricing for your parts, where your organization has sourcing turned on.
+- Live stock and pricing for your parts from electronics distributors, where your organization has sourcing turned on.
 
 ## What an agent can't do
 
